@@ -5,7 +5,7 @@
 go = "1.27.4"
 goreleaser = "2.20.3"
 k3d = "5.9.0"
-kubectl = "1.37.2"
+kubectl = "1.37.3"
 node = "26.13.1"
 
 # Linters
