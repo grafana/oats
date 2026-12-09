@@ -3,7 +3,7 @@
 # Runtime used by the black-box examples.
 "aqua:grafana/gcx" = "1.9.1"
 go = "1.27.4"
-goreleaser = "2.20.3"
+goreleaser = "2.20.5"
 k3d = "5.9.0"
 kubectl = "1.37.3"
 node = "26.14.0"
