@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.11.1](https://github.com/grafana/oats/compare/v0.11.0...v0.11.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** migrate to YAML v4 and update diagnostic assertions ([#682](https://github.com/grafana/oats/issues/682)) ([1a20907](https://github.com/grafana/oats/commit/1a209076a26edd4000e17bde93e69244c8c4dd78))
+* **deps:** update dependency aqua:grafana/gcx to v1.10.0 ([#721](https://github.com/grafana/oats/issues/721)) ([47fbf42](https://github.com/grafana/oats/commit/47fbf4272f04c222847de08a8caccda108ad2040))
+* **deps:** update dependency aqua:grafana/gcx to v1.8.0 ([#694](https://github.com/grafana/oats/issues/694)) ([d9ead14](https://github.com/grafana/oats/commit/d9ead14c6e9043602717b34cf60c27d534243a12))
+* **deps:** update dependency aqua:grafana/gcx to v1.9.1 ([#707](https://github.com/grafana/oats/issues/707)) ([bf1ed0d](https://github.com/grafana/oats/commit/bf1ed0db792255cbf5c9499ece0e4b0a71c4efa1))
+* **deps:** update module github.com/spf13/pflag to v1.1.0 ([#676](https://github.com/grafana/oats/issues/676)) ([3e95a3f](https://github.com/grafana/oats/commit/3e95a3fa102f0f1d1e43a8ed826b0e243d66bbd6))
+* **deps:** update module go.opentelemetry.io/collector/pdata to v1.71.0 ([#679](https://github.com/grafana/oats/issues/679)) ([1a4be03](https://github.com/grafana/oats/commit/1a4be032aac136152c1816d0748b3173b6aef62c))
+* **deps:** update module go.opentelemetry.io/collector/pdata to v1.72.0 ([#703](https://github.com/grafana/oats/issues/703)) ([042673f](https://github.com/grafana/oats/commit/042673feae3858d6883313b81406150ec6de8832))
+* **deps:** update module go.yaml.in/yaml/v3 to v3.0.6 ([#665](https://github.com/grafana/oats/issues/665)) ([79e7719](https://github.com/grafana/oats/commit/79e7719405ee030315c2600d88eed1985eace689))
+* **deps:** update module golang.org/x/sys to v0.50.0 ([#680](https://github.com/grafana/oats/issues/680)) ([ca15bdb](https://github.com/grafana/oats/commit/ca15bdbadeda7764ad46ca9a7cccd9c16a092c0a))
+* **deps:** update module golang.org/x/sys to v0.51.0 ([#719](https://github.com/grafana/oats/issues/719)) ([79fefc0](https://github.com/grafana/oats/commit/79fefc01110491ec1f89244c14e6c4eff7da47a1))
+* **deps:** update module golang.org/x/term to v0.48.0 ([#681](https://github.com/grafana/oats/issues/681)) ([196b683](https://github.com/grafana/oats/commit/196b683b4823cf18aa867129b28ea36e94789d08))
+* **security/unknown/:** update module golang.org/x/net to v0.64.0 [security] ([#722](https://github.com/grafana/oats/issues/722)) ([2c0150e](https://github.com/grafana/oats/commit/2c0150e08c0d33fc3f06eecc228b65d77cc4c596))
+
 ## [0.11.0](https://github.com/grafana/oats/compare/v0.10.0...v0.11.0) (2026-11-06)
 
 
