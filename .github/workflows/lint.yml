@@ -23,8 +23,8 @@ jobs:
       - name: Setup mise
         uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: v2026.12.11
-          sha256: 5096d3136955bbb50a224aae8eb98672f2063600883ecde30a6e707215745b11
+          version: v2026.12.19
+          sha256: 0ac81ba56d0b4fbe8830b1baf795ff40f98cde7ee930433d6b377f94dabad238
 
       - name: Lint
         env:
